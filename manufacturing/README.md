@@ -1,6 +1,6 @@
 # Order the NFC card from JLCPCB
 
-Altium Designer 26.12.2 generated the fabrication and placement data from [Main.PcbDoc at daf29b3](https://github.com/C-Nucifora/nfc-business-card/blob/daf29b35bb376a5d979735d72a80cd3a105ae409/Main.PcbDoc). The board passed Altium's design rule check with zero violations and zero waivers. A prototype still needs testing.
+Altium Designer 26.12.2 generated the fabrication and placement data from [Main.PcbDoc at 2d8f842](https://github.com/C-Nucifora/nfc-business-card/blob/2d8f842d5b3a58a0c70b743617f0ae3bef46ea27/Main.PcbDoc). The board passed Altium's design rule check with zero violations and zero waivers. A prototype still needs testing.
 
 ## Upload the files
 
@@ -16,13 +16,13 @@ Altium Designer 26.12.2 generated the fabrication and placement data from [Main.
 | Solder mask and legend | Black mask and white silkscreen on both sides |
 | Vias | Tented on both sides |
 | Assembly and finish | [Economic PCBA](https://jlcpcb.com/capabilities/pcb-assembly-capabilities), top only, lead-free HASL |
-| Order number | Choose removal to keep the artwork clear |
+| Order number | Remove the order number to keep the QR code and artwork clear |
 
 Check stock and minimum quantities at checkout, particularly for U1. C1 is a CCTC 180 nF, 50 V, X7R capacitor with ±10% tolerance in a 0603 package. D1 is the low-current Kingbright red LED rated at 2 mA. Check brightness at low current before substituting another LED.
 
 ## Check the preview
 
-View the component side with **Tap to open** upright. The CPL uses the lower-left board origin, millimetres and Altium's counterclockwise angles. [JLCPCB's zero angle can differ](https://jlcpcb.com/help/article/pcb-assembly-faqs-part-2). Check the actual pins against the silkscreen.
+View the component side with **Tap or scan** upright. The CPL uses the lower-left board origin, millimetres and Altium's counterclockwise angles. [JLCPCB's zero angle can differ](https://jlcpcb.com/help/article/pcb-assembly-faqs-part-2). Check the actual pins against the silkscreen.
 
 | Part | JLCPCB part | Position and orientation |
 | --- | --- | --- |
@@ -32,6 +32,8 @@ View the component side with **Tap to open** upright. The CPL uses the lower-lef
 | D1 | [C5354976](https://jlcpcb.com/partdetail/Kingbright-APHHS1005LSECK_J3PF/C5354976) | Rightmost. Cathode (pin 1, GND) at the bottom bar. Anode (pin 2) at the top. |
 
 The ZIP includes the outline, both copper layers, both solder masks, both silkscreens, top paste and an Excellon drill file. The outline file is Altium's `Main.GM` renamed to `Main.GM1`. Check for two 0.3048 mm plated holes on the bottom return trace, 14 top paste openings and no bottom mask openings. The name should read normally when viewed from the bottom.
+
+The QR code sits to the right of the prompt. It measures 21.46 mm square, including a 2.32 mm white border on all four sides. The dark squares are black solder mask showing through gaps in the white silkscreen. Keep the whole border clear. The code decoded to `https://christiannucifora.com` from both the Gerber preview and the Altium render.
 
 ## Footprint and clearance checks
 
@@ -48,4 +50,4 @@ The Altium clearance rule for U1 pads against one another and the ground and VOU
 
 ## After assembly
 
-Write the [portfolio URL as an NDEF URI](../README.md#how-it-works). Verify the destination opens on a signed-out phone before locking any tag. Test the LED, read range and wallet fit before ordering a larger batch.
+Write the [portfolio URL as an NDEF URI](../README.md#how-it-works). On a signed-out phone, scan the printed QR code and tap the card. Check that both open the portfolio before locking any tag. Test the LED, read range and wallet fit before ordering a larger batch.
