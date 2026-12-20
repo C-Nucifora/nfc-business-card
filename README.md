@@ -24,6 +24,6 @@ Open [NFC Business Card.PrjPcb](NFC%20Business%20Card.PrjPcb) in Altium Designer
 
 ## Order from JLCPCB
 
-The [ordering guide](manufacturing/README.md) covers the [Gerber and drill ZIP](manufacturing/NFC-Business-Card-Gerbers.zip), [bill of materials](manufacturing/BOM.csv) and [placement file](manufacturing/CPL.csv). Select black solder mask and white silkscreen on both sides. Assembly goes on the **top** side, opposite the LiDAR artwork.
+The [ordering guide](manufacturing/README.md) covers the [Gerber and drill ZIP](manufacturing/NFC-Business-Card-Gerbers.zip), [bill of materials](manufacturing/BOM.csv) and [placement file](manufacturing/CPL.csv). Select 1.6 mm FR-4, black solder mask and white silkscreen on both sides. Assembly goes on the **top** side, opposite the LiDAR artwork.
 
-**Request a manufacturing review before paying.** Seven U1 pads are 0.22 mm wide and C1 sits close to U1. The guide lists the dimensions, assembly orientation and parts to check for availability.
+Check availability for all four parts at checkout. In the placement preview, confirm that U1 pin 1 points towards the lower-left corner mark and the LED cathode sits beside the bottom bar when "Tap to open" is upright.
