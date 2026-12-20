@@ -4,7 +4,7 @@ An 85 × 53 mm PCB business card designed to open [Christian Nucifora’s portfo
 
 | Front | Component side |
 | --- | --- |
-| ![LiDAR point cloud, path and tap cue](docs/front.jpg) | ![Antenna coil, NFC prompt and components](docs/back.jpg) |
+| ![LiDAR point cloud, path and tap cue](docs/front.png) | ![Antenna coil, NFC prompt and components](docs/back.png) |
 
 Both views are Altium renders. The board passed Altium’s design rule check with zero violations and zero waivers. NFC range, LED brightness and silkscreen legibility still need testing on a physical board.
 
@@ -22,4 +22,10 @@ Open [NFC Business Card.PrjPcb](NFC%20Business%20Card.PrjPcb) in Altium Designer
 - [Main.PcbDoc](Main.PcbDoc) contains the two-layer board, rounded outline, antenna and silkscreen. The name and LiDAR artwork are on Bottom Overlay. The components and centred tap prompt are on the top side.
 - [Main.SchLib](Main.SchLib) and [Main.PcbLib](Main.PcbLib) contain the local symbols and footprints.
 
-The repository contains the editable design. Generate fabrication outputs from the PCB document after checking the chosen manufacturer’s design rules.
+## Fabrication
+
+Specify **black solder mask and white silkscreen on both sides** when ordering. The colours in Altium control the 3D preview. Select the colours separately in the fabricator’s order form and include both silkscreen layers in the fabrication export.
+
+The design uses nominal 1 oz copper on both layers. The smallest pad gap is 0.20 mm at the LED (D1). The closest pads on the NFC tag (U1) are 0.28 mm apart. Both exceed [JLCPCB’s 0.13 mm minimum for a black solder mask bridge on 1 oz copper](https://jlcpcb.com/blog/basic-design-of-solder-mask).
+
+Generate the fabrication files from the PCB document and check the manufacturer’s preview before ordering. Confirm the front lettering reads correctly when viewed from the bottom of the board.
