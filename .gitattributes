@@ -1,0 +1,5 @@
+*.PcbDoc binary
+*.PcbLib binary
+*.SchDoc binary
+*.SchLib binary
+*.PrjPcb -text whitespace=cr-at-eol

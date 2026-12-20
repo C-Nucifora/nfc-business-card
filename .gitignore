@@ -1,0 +1,19 @@
+# Altium local history, workspace state and generated files
+History/
+__Previews/
+Project Logs for */
+Project Outputs for */
+*.PrjPcbStructure
+*.PrjPcbPreview
+*.PrjPcb.local
+*.PcbDoc.htm
+*.SchDoc.htm
+*.SchDocPreview
+*.PcbDocPreview
+*.DsnWrk
+*.Lck
+*.$$$
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
